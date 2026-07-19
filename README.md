@@ -1,7 +1,7 @@
 # Azure Cloud & DevOps Internship
 
 ## About Me
-Student pursuing Artificial Intelligence and Data Science.
+Student pursuing Information Technology.
 
 ## Internship Objectives
 - Learn Azure Cloud
